@@ -42,5 +42,7 @@ workflows:
           cp -R HotApp.app Payload/
           zip -qry HotApp.ipa Payload
           ls -lh HotApp.ipa
+          zip -qry HotApp.zip HotApp.ipa
     artifacts:
       - HotApp.ipa
+      - HotApp.zip
